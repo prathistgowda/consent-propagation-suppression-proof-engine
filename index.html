@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Consent Propagation & Suppression Proof Engine</title><meta name="description" content="Synthetic simulator for consent changing mid-journey: identity scope, merge policy, propagation latency, AJO pre-send gates, suppression, fallback, and CJA proof."><link rel="stylesheet" href="src/styles.css"></head>
+<body><header><p class="eyebrow">Adobe Experience Platform · Consent as live state</p><h1>Consent Propagation &<br>Suppression Proof Engine</h1><p class="lede">Maya unsubscribes during a journey wait. Does AJO suppress, send, or hold — and can CJA prove it?</p><p class="note">Synthetic educational simulator — not an Adobe official tool. No Adobe org, customer data, or client code. Verify consent, identity, merge, exit, and reporting behavior against current Experience League documentation and your sandbox.</p></header>
+<main>
+<section class="panel"><h2>Presets</h2><div id="presets" class="presets"></div></section>
+<section class="grid"><form id="controls" class="panel"><h2>Controls</h2>
+<label>Consent source<select name="consentSource"><option>email-unsubscribe</option><option>web-preference-center</option><option>sms-stop</option><option>call-center</option><option>api</option></select></label>
+<label>Consent channel scope<select name="consentChannelScope"><option>channel-specific</option><option>global</option></select></label>
+<label>Channel<select name="channel"><option>email</option><option>push</option><option>sms</option></select></label>
+<label>Identity scope<select name="identityScope"><option>profile</option><option>idSpecific</option></select></label>
+<label>Consent fragment<select name="consentFragment"><option>crm</option><option>email-hash</option><option>ecid</option><option>phone</option><option>loyalty</option></select></label>
+<label>Journey identity<select name="journeyIdentity"><option>crm</option><option>email-hash</option><option>ecid</option><option>phone</option><option>loyalty</option></select></label>
+<label class="check"><input type="checkbox" name="identityLinked"> Identity fragments linked</label>
+<label>Merge winner<select name="mergeWinner"><option>latest-opt-out</option><option>stale-opt-in</option></select></label>
+<label>Propagation latency (min)<input type="number" name="propagationLatencyMinutes" min="0" max="10080"></label>
+<label>Consent change minute<input type="number" name="consentChangeMinute" min="0" max="10080"></label>
+<label>Journey wait (min)<input type="number" name="waitMinutes" min="0" max="43200"></label>
+<label>Branch<select name="branch"><option>standard</option><option>high-value</option><option>winback</option></select></label>
+<label>Retry count<input type="number" name="retryCount" min="0" max="10"></label>
+<label class="check"><input type="checkbox" name="channelSwitch"> Channel switch</label>
+<label>Target channel<select name="targetChannel"><option>push</option><option>sms</option><option>email</option></select></label>
+<label>Pre-send gate<select name="preSendGate"><option>before-each-send</option><option>after-wait-only</option><option>entry-only</option><option>none</option></select></label>
+<label>Exit criteria<select name="exitCriteria"><option>listening</option><option>none</option></select></label>
+<label>Suppression check<select name="suppressionCheck"><option>pre-send</option><option>entry-only</option><option>none</option></select></label>
+<label>Suppression identity<select name="suppressionIdentity"><option>crm</option><option>email-hash</option><option>ecid</option><option>phone</option><option>loyalty</option></select></label>
+<label>Fallback channel<select name="fallbackChannel"><option>none</option><option>push</option><option>sms</option><option>email</option></select></label>
+<label class="check"><input type="checkbox" name="fallbackConsentChecked"> Fallback consent checked</label>
+<fieldset><legend>CJA proof datasets</legend>
+<label class="check"><input type="checkbox" name="cja" value="journey-step"> Journey Step Events</label>
+<label class="check"><input type="checkbox" name="cja" value="message-feedback"> Message Feedback</label>
+<label class="check"><input type="checkbox" name="cja" value="email-tracking"> Email Tracking</label>
+<label class="check"><input type="checkbox" name="cja" value="suppression-log"> Suppression evidence</label></fieldset>
+</form>
+<section class="panel result"><div class="score"><span id="score">100</span><small>proof score</small></div><h2 id="decision">SUPPRESS</h2><p id="readiness"></p><p id="summary"></p><div class="actions"><button id="copy">Copy report</button><button id="download">Download JSON</button></div><h3>Timeline</h3><ol id="timeline"></ol></section></section>
+<section class="panel"><h2>Findings</h2><div id="findings"></div></section>
+<section class="panel"><h2>Evidence table</h2><table><thead><tr><th>Layer</th><th>Question</th><th>Status</th></tr></thead><tbody id="evidence"></tbody></table></section>
+</main><footer>Companions: <a href="https://prathistgowda.github.io/ajo-journey-failure-simulator/">AJO Journey Failure Simulator</a> · <a href="https://prathistgowda.github.io/identity-graph-breakpoint-simulator/">Identity Graph Breakpoint Simulator</a> · <a href="https://prathistgowda.github.io/xdm-ingestion-contract-validator/">XDM Ingestion Contract Validator</a></footer>
+<script type="module" src="src/app.js"></script></body></html>
