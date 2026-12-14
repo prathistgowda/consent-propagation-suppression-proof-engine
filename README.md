@@ -2,14 +2,14 @@
 
 # Consent Propagation & Suppression Proof Engine
 
-**Production context:** Credit One Bank project · Started Aug 2024. Expert patterns from project work that helped the organization; synthetic system, no client data/official endorsement.
+**Project context:** Credit One Bank project · Started Aug 2024. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/Live-demo-2563eb)](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Synthetic only](https://img.shields.io/badge/Synthetic-only-amber)
 
-Interactive synthetic simulator for the hardest consent failure: **Maya opts out while AJO is waiting**. Entry eligibility was true. Permission changed. Does the journey suppress, send, or hold — and can CJA prove it?
+Interactive synthetic simulator for a difficult consent failure: **Maya opts out while AJO is waiting**. Entry eligibility was true. Permission changed. Does the journey suppress, send, or hold — and can CJA prove it?
 
 ![Demo](assets/demo.gif)
 
