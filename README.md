@@ -2,7 +2,7 @@
 
 # Consent Propagation & Suppression Proof Engine
 
-**Production context:** Credit One Bank · Aug 2024. Synthetic educational model only — no client data, client code, or official endorsement.
+**Production context:** Credit One Bank project · Started Aug 2024. Expert patterns from project work that helped the organization; synthetic system, no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/Live-demo-2563eb)](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/)
