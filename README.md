@@ -2,7 +2,7 @@
 
 # Consent Propagation & Suppression Proof Engine
 
-**Project context:** Credit One Bank project · Started Aug 2024. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
+**Project context:** Bank project · Started Aug 2024. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/Live-demo-2563eb)](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/)
