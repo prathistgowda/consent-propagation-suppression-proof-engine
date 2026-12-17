@@ -61,3 +61,9 @@ Synthetic educational simulator — **not an Adobe official tool**. No Adobe org
 - **Hold / rollback trigger:** Stale opt-in wins, suppression identity differs, or fallback channel is unchecked. Hold — a delayed send is recoverable, a wrong send is not.
 
 Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
+
+## Resume skill mapping
+
+Consent/preferences, DULE governance, GDPR/HIPAA/CCPA controls, suppression/fatigue, and CJA proof — the resume's consent and suppression work across financial-services and healthcare contexts, modelled synthetically.
+
+No client name or client data is published here; examples are synthetic and labelled.
