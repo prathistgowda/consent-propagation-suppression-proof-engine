@@ -2,7 +2,7 @@
 
 # Consent Propagation & Suppression Proof Engine
 
-**Project context:** Financial-services journey work · Aug 2024–Nov 2026. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
+**Project context:** Credit One Bank · Aug 2024–Nov 2026. Company named as project context only. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/Live-demo-2563eb)](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/)
@@ -64,6 +64,6 @@ Synthetic, deterministic proof only — verify product behaviour against current
 
 ## Resume skill mapping
 
-Consent/preferences, DULE governance, GDPR/HIPAA/CCPA controls, suppression/fatigue, and CJA proof — the resume's consent and suppression work across financial-services and healthcare contexts, modelled synthetically.
+Consent/preferences, DULE governance, GDPR/HIPAA/CCPA controls, suppression/fatigue, and CJA proof — the resume's consent and suppression work across Credit One Bank and healthcare contexts, modelled synthetically.
 
-No client name or client data is published here; examples are synthetic and labelled.
+Credit One Bank is named as project context only; no client data is published here, examples are synthetic and labelled.
