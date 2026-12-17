@@ -2,7 +2,7 @@
 
 # Consent Propagation & Suppression Proof Engine
 
-**Project context:** Bank project · Started Aug 2024. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
+**Project context:** Financial-services journey work · Aug 2024–Nov 2026. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/Live-demo-2563eb)](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/)
@@ -51,3 +51,13 @@ Synthetic educational simulator — **not an Adobe official tool**. No Adobe org
 - [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator)
 - [XDM Ingestion Contract Validator](https://github.com/prathistgowda/xdm-ingestion-contract-validator)
 - [Portfolio](https://prathistgowda.github.io/)
+
+
+## Expert decision brief
+
+- **Decision:** Send, suppress, or hold — entry eligibility is only a snapshot.
+- **Failure seam:** Opt-out lands during a journey wait; profile vs idSpecific scope, stale merge winner, retry, or channel switch bypasses it.
+- **Proof to demand:** Pre-send gate before every send and channel switch; suppression identity reconciled to journey identity; propagation latency measured; journey-step, message-feedback, tracking, and suppression evidence joined in CJA.
+- **Hold / rollback trigger:** Stale opt-in wins, suppression identity differs, or fallback channel is unchecked. Hold — a delayed send is recoverable, a wrong send is not.
+
+Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
